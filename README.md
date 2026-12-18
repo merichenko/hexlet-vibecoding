@@ -1,1 +1,2 @@
 # hexlet-vibecoding
+Учусь вайбкодингу
